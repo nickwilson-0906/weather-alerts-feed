@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-29T02:30:58.417Z",
+  "lastUpdated": "2026-11-29T11:01:26.752Z",
   "retentionDays": 90,
-  "totalEvents": 31,
+  "totalEvents": 29,
   "activeEvents": 3,
   "events": [
     {
@@ -17,7 +17,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
       "publishedAt": "2026-07-03T12:57:35.000Z",
       "firstSeen": "2026-10-28T20:18:03.635Z",
-      "lastSeen": "2026-11-29T02:30:58.417Z",
+      "lastSeen": "2026-11-29T11:01:26.752Z",
       "active": true
     },
     {
@@ -33,7 +33,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
       "publishedAt": "2026-04-30T13:07:47.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-11-29T02:30:58.417Z",
+      "lastSeen": "2026-11-29T11:01:26.752Z",
       "active": true
     },
     {
@@ -49,7 +49,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
       "publishedAt": "2026-07-03T12:57:40.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-11-29T02:30:58.417Z",
+      "lastSeen": "2026-11-29T11:01:26.752Z",
       "active": true
     },
     {
@@ -493,40 +493,6 @@
       "lastSeen": "2026-09-07T19:46:51.740Z",
       "active": false,
       "endedAt": "2026-09-07T22:42:03.111Z"
-    },
-    {
-      "id": "philippines:weatheralert:droughtisongoinginaustraliaindonesiacambodialaospapuanewguineaphilippinesso",
-      "country": "Philippines",
-      "event": "Weather Alert",
-      "severity": "Moderate",
-      "currentSeverity": "Moderate",
-      "urgency": "Future",
-      "headline": "Drought is on going in Australia, Indonesia, Cambodia, Laos, Papua New Guinea, Philippines, Solomon Is., Thailand, Vietnam",
-      "description": "The  Drought notification level is Green.",
-      "source": "GDACS",
-      "link": "https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
-      "publishedAt": "2026-04-30T13:07:47.000Z",
-      "firstSeen": "2026-08-04T13:25:02.748Z",
-      "lastSeen": "2026-08-31T07:28:37.046Z",
-      "active": false,
-      "endedAt": "2026-08-31T15:21:03.552Z"
-    },
-    {
-      "id": "guatemala:weatheralert:droughtisongoinginbelizeguatemalahondurasmexiconicaraguaelsalvador",
-      "country": "Guatemala",
-      "event": "Weather Alert",
-      "severity": "Severe",
-      "currentSeverity": "Severe",
-      "urgency": "Expected",
-      "headline": "Drought is on going in Belize, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "description": "The  Drought notification level is Orange.",
-      "source": "GDACS",
-      "link": "https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
-      "publishedAt": "2026-07-03T12:57:40.000Z",
-      "firstSeen": "2026-08-17T10:42:50.150Z",
-      "lastSeen": "2026-08-31T07:28:37.046Z",
-      "active": false,
-      "endedAt": "2026-08-31T15:21:03.552Z"
     }
   ]
 }
