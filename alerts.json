@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T10:39:01.185Z",
+  "lastUpdated": "2026-11-30T23:43:51.353Z",
   "alerts": {
     "Philippines": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-11-30T10:39:01.116Z"
+        "fetchedAt": "2026-11-30T23:43:51.193Z"
       }
     ],
     "Colombia": [
@@ -24,24 +24,9 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-11-30T10:39:01.116Z"
+        "fetchedAt": "2026-11-30T23:43:51.193Z"
       }
     ]
   },
-  "cityAlerts": {
-    "Manila": [
-      {
-        "event": "Heavy Rain Alert",
-        "severity": "Severe",
-        "urgency": "Expected",
-        "headline": "Heavy rainfall in Manila",
-        "description": "Current conditions: Slight rain showers. Current rainfall rate: 0.4mm. Today's expected total: 33.2mm. Temperature: 25.6°C, Humidity: 95%, Wind: 2.3 km/h.",
-        "source": "Open-Meteo",
-        "link": "https://open-meteo.com/",
-        "publishedAt": "2026-11-30T10:39:01.185Z",
-        "fetchedAt": "2026-11-30T10:39:01.185Z",
-        "cityLevel": true
-      }
-    ]
-  }
+  "cityAlerts": {}
 }
