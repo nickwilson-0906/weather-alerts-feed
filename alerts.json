@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-01T12:36:44.331Z",
+  "lastUpdated": "2026-12-02T11:10:13.541Z",
   "alerts": {
+    "Philippines": [
+      {
+        "event": "Flood Alert",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Green flood alert in Philippines",
+        "description": "On 29/11/2026, a flood started in Philippines, lasting until 01/12/2026 (last update). The flood caused 0 deaths and 138 displaced .",
+        "source": "GDACS",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104312",
+        "publishedAt": "2026-12-02T08:20:39.000Z",
+        "fetchedAt": "2026-12-02T11:10:13.484Z"
+      },
+      {
+        "event": "Weather Alert",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+        "description": "The  Drought notification level is Green.",
+        "source": "GDACS",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
+        "publishedAt": "2026-04-30T13:07:47.000Z",
+        "fetchedAt": "2026-12-02T11:10:13.485Z"
+      }
+    ],
     "Colombia": [
       {
         "event": "Weather Alert",
@@ -11,31 +35,18 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-01T12:20:36.423Z"
+        "fetchedAt": "2026-12-02T11:10:13.485Z"
       },
       {
         "event": "Flood Alert",
         "severity": "Moderate",
         "urgency": "Future",
         "headline": "Green flood alert in Colombia",
-        "description": "On 18/11/2026, a flood started in Colombia, lasting until 20/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+        "description": "On 18/11/2026, a flood started in Colombia, lasting until 29/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104294",
         "publishedAt": "2026-11-23T07:13:16.000Z",
-        "fetchedAt": "2026-12-01T12:20:36.422Z"
-      }
-    ],
-    "Philippines": [
-      {
-        "event": "Weather Alert",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-        "description": "The  Drought notification level is Green.",
-        "source": "GDACS",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
-        "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-01T12:20:36.423Z"
+        "fetchedAt": "2026-12-02T11:10:13.485Z"
       }
     ]
   },
