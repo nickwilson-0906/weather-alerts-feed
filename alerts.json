@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:57:06.640Z",
+  "lastUpdated": "2026-12-05T23:02:02.479Z",
   "alerts": {
     "Philippines": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104312",
         "publishedAt": "2026-12-02T08:20:39.000Z",
-        "fetchedAt": "2026-12-05T16:57:06.478Z"
+        "fetchedAt": "2026-12-05T23:02:02.421Z"
       },
       {
         "event": "Weather Alert",
@@ -22,7 +22,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-05T16:57:06.479Z"
+        "fetchedAt": "2026-12-05T23:02:02.423Z"
       }
     ],
     "Colombia": [
@@ -35,7 +35,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-05T16:57:06.479Z"
+        "fetchedAt": "2026-12-05T23:02:02.423Z"
       }
     ]
   },
