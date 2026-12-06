@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T03:58:27.819Z",
+  "lastUpdated": "2026-12-06T13:14:57.284Z",
   "alerts": {
     "Philippines": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-06T03:58:27.745Z"
+        "fetchedAt": "2026-12-06T13:14:57.207Z"
       }
     ],
     "Colombia": [
@@ -24,7 +24,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-06T03:58:27.745Z"
+        "fetchedAt": "2026-12-06T13:14:57.207Z"
       }
     ]
   },
