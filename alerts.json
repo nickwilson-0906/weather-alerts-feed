@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:14:57.284Z",
+  "lastUpdated": "2026-12-06T21:22:08.719Z",
   "alerts": {
     "Philippines": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-06T13:14:57.207Z"
+        "fetchedAt": "2026-12-06T21:22:08.685Z"
       }
     ],
     "Colombia": [
@@ -24,9 +24,24 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-06T13:14:57.207Z"
+        "fetchedAt": "2026-12-06T21:22:08.685Z"
       }
     ]
   },
-  "cityAlerts": {}
+  "cityAlerts": {
+    "Guatemala City": [
+      {
+        "event": "Rain Advisory",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Light drizzle in Guatemala City",
+        "description": "Current conditions: Light drizzle. Current rainfall rate: 0.03mm. Today's expected total: 1mm. Temperature: 26°C, Humidity: 47%, Wind: 8.1 km/h.",
+        "source": "Open-Meteo",
+        "link": "https://open-meteo.com/",
+        "publishedAt": "2026-12-06T21:22:08.719Z",
+        "fetchedAt": "2026-12-06T21:22:08.719Z",
+        "cityLevel": true
+      }
+    ]
+  }
 }
