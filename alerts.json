@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T02:54:07.101Z",
+  "lastUpdated": "2026-12-08T14:07:14.457Z",
   "alerts": {
-    "Philippines": [
-      {
-        "event": "Weather Alert",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-        "description": "The  Drought notification level is Green.",
-        "source": "GDACS",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
-        "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-08T02:54:07.005Z"
-      }
-    ],
     "Colombia": [
       {
         "event": "Weather Alert",
@@ -24,24 +11,33 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-08T02:54:07.005Z"
+        "fetchedAt": "2026-12-08T14:07:14.388Z"
+      },
+      {
+        "event": "Flood Alert",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Green flood alert in Colombia",
+        "description": "On 18/11/2026, a flood started in Colombia, lasting until 30/11/2026 (last update). The flood caused 1 deaths and 0 displaced .",
+        "source": "GDACS",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104294",
+        "publishedAt": "2026-11-23T07:13:16.000Z",
+        "fetchedAt": "2026-12-08T14:07:14.388Z"
+      }
+    ],
+    "Philippines": [
+      {
+        "event": "Weather Alert",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+        "description": "The  Drought notification level is Green.",
+        "source": "GDACS",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
+        "publishedAt": "2026-04-30T13:07:47.000Z",
+        "fetchedAt": "2026-12-08T14:07:14.388Z"
       }
     ]
   },
-  "cityAlerts": {
-    "Manila": [
-      {
-        "event": "Rain Advisory",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Light drizzle in Manila",
-        "description": "Current conditions: Light drizzle. Current rainfall rate: 0.03mm. Today's expected total: 1mm. Temperature: 31.1°C, Humidity: 60%, Wind: 3.7 km/h.",
-        "source": "Open-Meteo",
-        "link": "https://open-meteo.com/",
-        "publishedAt": "2026-12-08T02:54:07.100Z",
-        "fetchedAt": "2026-12-08T02:54:07.100Z",
-        "cityLevel": true
-      }
-    ]
-  }
+  "cityAlerts": {}
 }
