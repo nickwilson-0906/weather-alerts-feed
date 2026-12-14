@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T23:01:32.674Z",
+  "lastUpdated": "2026-12-14T10:46:44.700Z",
   "alerts": {
     "Guatemala": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-13T23:01:32.467Z"
+        "fetchedAt": "2026-12-14T10:46:44.613Z"
       }
     ],
     "Philippines": [
@@ -24,7 +24,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-13T23:01:32.467Z"
+        "fetchedAt": "2026-12-14T10:46:44.613Z"
       }
     ],
     "Colombia": [
@@ -37,24 +37,9 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-13T23:01:32.467Z"
+        "fetchedAt": "2026-12-14T10:46:44.613Z"
       }
     ]
   },
-  "cityAlerts": {
-    "Guatemala City": [
-      {
-        "event": "Rain Advisory",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Light drizzle in Guatemala City",
-        "description": "Current conditions: Light drizzle. Current rainfall rate: 0.03mm. Today's expected total: 0.2mm. Temperature: 24.6°C, Humidity: 53%, Wind: 10.1 km/h.",
-        "source": "Open-Meteo",
-        "link": "https://open-meteo.com/",
-        "publishedAt": "2026-12-13T23:01:32.673Z",
-        "fetchedAt": "2026-12-13T23:01:32.674Z",
-        "cityLevel": true
-      }
-    ]
-  }
+  "cityAlerts": {}
 }
