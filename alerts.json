@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T16:00:10.460Z",
+  "lastUpdated": "2026-12-17T20:30:23.168Z",
   "alerts": {
     "Philippines": [
+      {
+        "event": "Weather Alert",
+        "severity": "Severe",
+        "urgency": "Expected",
+        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+        "description": "The  Drought notification level is Orange.",
+        "source": "GDACS",
+        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
+        "publishedAt": "2026-04-30T13:07:47.000Z",
+        "fetchedAt": "2026-12-17T20:30:23.011Z"
+      },
       {
         "event": "Weather Alert",
         "severity": "Moderate",
@@ -11,18 +22,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=VO&amp;eventid=1000154",
         "publishedAt": "2026-12-16T07:27:18.000Z",
-        "fetchedAt": "2026-12-17T16:00:10.372Z"
-      },
-      {
-        "event": "Weather Alert",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-        "description": "The  Drought notification level is Green.",
-        "source": "GDACS",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
-        "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-17T16:00:10.374Z"
+        "fetchedAt": "2026-12-17T20:30:23.009Z"
       }
     ],
     "Guatemala": [
@@ -30,12 +30,12 @@
         "event": "Weather Alert",
         "severity": "Severe",
         "urgency": "Expected",
-        "headline": "Drought is on going in Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",
+        "headline": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
         "description": "The  Drought notification level is Orange.",
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-17T16:00:10.374Z"
+        "fetchedAt": "2026-12-17T20:30:23.011Z"
       }
     ],
     "Colombia": [
@@ -43,12 +43,12 @@
         "event": "Weather Alert",
         "severity": "Severe",
         "urgency": "Expected",
-        "headline": "Drought is on going in Aruba, Brazil, Colombia, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+        "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
         "description": "The  Drought notification level is Orange.",
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-17T16:00:10.374Z"
+        "fetchedAt": "2026-12-17T20:30:23.011Z"
       }
     ]
   },
