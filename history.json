@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T20:30:23.170Z",
+  "lastUpdated": "2026-12-17T23:55:07.798Z",
   "retentionDays": 90,
   "totalEvents": 29,
-  "activeEvents": 4,
+  "activeEvents": 3,
   "events": [
     {
       "id": "philippines:weatheralert:droughtisongoinginbruneiindonesiacambodialaosmalaysiapapuanewguineaphilippi",
@@ -17,7 +17,39 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
       "publishedAt": "2026-04-30T13:07:47.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-12-17T20:30:23.170Z",
+      "lastSeen": "2026-12-17T23:55:07.798Z",
+      "active": true
+    },
+    {
+      "id": "guatemala:weatheralert:droughtisongoinginbelizecostaricadominicanrepublicguatemalahondurasmexiconica",
+      "country": "Guatemala",
+      "event": "Weather Alert",
+      "severity": "Severe",
+      "currentSeverity": "Severe",
+      "urgency": "Expected",
+      "headline": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+      "description": "The  Drought notification level is Orange.",
+      "source": "GDACS",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
+      "publishedAt": "2026-07-03T12:57:40.000Z",
+      "firstSeen": "2026-12-17T20:30:23.170Z",
+      "lastSeen": "2026-12-17T23:55:07.798Z",
+      "active": true
+    },
+    {
+      "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiafrenchguianaguyanapanamaperusurina",
+      "country": "Colombia",
+      "event": "Weather Alert",
+      "severity": "Severe",
+      "currentSeverity": "Severe",
+      "urgency": "Expected",
+      "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+      "description": "The  Drought notification level is Orange.",
+      "source": "GDACS",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
+      "publishedAt": "2026-07-03T12:57:35.000Z",
+      "firstSeen": "2026-12-17T20:30:23.170Z",
+      "lastSeen": "2026-12-17T23:55:07.798Z",
       "active": true
     },
     {
@@ -34,40 +66,8 @@
       "publishedAt": "2026-07-10T06:03:01.000Z",
       "firstSeen": "2026-07-10T08:52:37.157Z",
       "lastSeen": "2026-12-17T20:30:23.170Z",
-      "active": true,
-      "endedAt": "2026-10-14T23:52:35.064Z"
-    },
-    {
-      "id": "guatemala:weatheralert:droughtisongoinginbelizecostaricadominicanrepublicguatemalahondurasmexiconica",
-      "country": "Guatemala",
-      "event": "Weather Alert",
-      "severity": "Severe",
-      "currentSeverity": "Severe",
-      "urgency": "Expected",
-      "headline": "Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "description": "The  Drought notification level is Orange.",
-      "source": "GDACS",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
-      "publishedAt": "2026-07-03T12:57:40.000Z",
-      "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-17T20:30:23.170Z",
-      "active": true
-    },
-    {
-      "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiafrenchguianaguyanapanamaperusurina",
-      "country": "Colombia",
-      "event": "Weather Alert",
-      "severity": "Severe",
-      "currentSeverity": "Severe",
-      "urgency": "Expected",
-      "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-      "description": "The  Drought notification level is Orange.",
-      "source": "GDACS",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
-      "publishedAt": "2026-07-03T12:57:35.000Z",
-      "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-17T20:30:23.170Z",
-      "active": true
+      "active": false,
+      "endedAt": "2026-12-17T23:55:07.798Z"
     },
     {
       "id": "guatemala:weatheralert:droughtisongoinginbelizecostaricacubadominicanrepublicguatemalahondurasmexico",
