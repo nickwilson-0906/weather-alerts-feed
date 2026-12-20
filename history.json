@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:11:43.928Z",
+  "lastUpdated": "2026-12-20T17:48:52.264Z",
   "retentionDays": 90,
   "totalEvents": 30,
   "activeEvents": 4,
@@ -17,7 +17,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
       "publishedAt": "2026-04-30T13:07:47.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-12-20T13:11:43.928Z",
+      "lastSeen": "2026-12-20T17:48:52.264Z",
       "active": true
     },
     {
@@ -33,7 +33,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
       "publishedAt": "2026-07-03T12:57:40.000Z",
       "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-20T13:11:43.928Z",
+      "lastSeen": "2026-12-20T17:48:52.264Z",
       "active": true
     },
     {
@@ -49,7 +49,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
       "publishedAt": "2026-07-03T12:57:35.000Z",
       "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-20T13:11:43.928Z",
+      "lastSeen": "2026-12-20T17:48:52.264Z",
       "active": true
     },
     {
@@ -65,7 +65,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
       "publishedAt": "2026-12-19T05:16:58.000Z",
       "firstSeen": "2026-12-19T05:38:32.580Z",
-      "lastSeen": "2026-12-20T13:11:43.928Z",
+      "lastSeen": "2026-12-20T17:48:52.264Z",
       "active": true
     },
     {
