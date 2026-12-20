@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T22:34:49.688Z",
+  "lastUpdated": "2026-12-20T01:28:03.914Z",
   "alerts": {
     "Guatemala": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-19T22:34:49.542Z"
+        "fetchedAt": "2026-12-20T01:28:03.699Z"
       },
       {
         "event": "Earthquake",
@@ -22,7 +22,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
         "publishedAt": "2026-12-19T05:16:58.000Z",
-        "fetchedAt": "2026-12-19T22:34:49.539Z"
+        "fetchedAt": "2026-12-20T01:28:03.697Z"
       }
     ],
     "Philippines": [
@@ -35,7 +35,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-19T22:34:49.542Z"
+        "fetchedAt": "2026-12-20T01:28:03.699Z"
       }
     ],
     "Colombia": [
@@ -48,7 +48,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-19T22:34:49.542Z"
+        "fetchedAt": "2026-12-20T01:28:03.699Z"
       }
     ]
   },
