@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T03:48:09.677Z",
+  "lastUpdated": "2026-12-22T11:14:16.398Z",
   "alerts": {
     "Guatemala": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-22T03:48:09.534Z"
+        "fetchedAt": "2026-12-22T11:14:16.296Z"
       },
       {
         "event": "Earthquake",
@@ -22,7 +22,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
         "publishedAt": "2026-12-19T05:16:58.000Z",
-        "fetchedAt": "2026-12-22T03:48:09.531Z"
+        "fetchedAt": "2026-12-22T11:14:16.293Z"
       }
     ],
     "Philippines": [
@@ -30,12 +30,12 @@
         "event": "Weather Alert",
         "severity": "Severe",
         "urgency": "Expected",
-        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+        "headline": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
         "description": "The  Drought notification level is Orange.",
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-22T03:48:09.534Z"
+        "fetchedAt": "2026-12-22T11:14:16.296Z"
       }
     ],
     "Colombia": [
@@ -43,29 +43,14 @@
         "event": "Weather Alert",
         "severity": "Severe",
         "urgency": "Expected",
-        "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+        "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
         "description": "The  Drought notification level is Orange.",
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-22T03:48:09.534Z"
+        "fetchedAt": "2026-12-22T11:14:16.296Z"
       }
     ]
   },
-  "cityAlerts": {
-    "Manila": [
-      {
-        "event": "Rain Advisory",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Light drizzle in Manila",
-        "description": "Current conditions: Light drizzle. Current rainfall rate: 0.03mm. Today's expected total: 0.3mm. Temperature: 30.9°C, Humidity: 52%, Wind: 14.1 km/h.",
-        "source": "Open-Meteo",
-        "link": "https://open-meteo.com/",
-        "publishedAt": "2026-12-22T03:48:09.677Z",
-        "fetchedAt": "2026-12-22T03:48:09.677Z",
-        "cityLevel": true
-      }
-    ]
-  }
+  "cityAlerts": {}
 }

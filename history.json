@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-22T03:48:09.679Z",
+  "lastUpdated": "2026-12-22T11:14:16.400Z",
   "retentionDays": 90,
-  "totalEvents": 30,
+  "totalEvents": 31,
   "activeEvents": 4,
   "events": [
     {
@@ -17,7 +17,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
       "publishedAt": "2026-04-30T13:07:47.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-12-22T03:48:09.679Z",
+      "lastSeen": "2026-12-22T11:14:16.400Z",
       "active": true
     },
     {
@@ -33,7 +33,39 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
       "publishedAt": "2026-07-03T12:57:40.000Z",
       "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-22T03:48:09.679Z",
+      "lastSeen": "2026-12-22T11:14:16.400Z",
+      "active": true
+    },
+    {
+      "id": "guatemala:earthquake:greenearthquakemagnitude55mdepth:35kminguatemala1912202604:56utc950thousandinmm",
+      "country": "Guatemala",
+      "event": "Earthquake",
+      "severity": "Moderate",
+      "currentSeverity": "Moderate",
+      "urgency": "Future",
+      "headline": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+      "description": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+      "source": "GDACS",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
+      "publishedAt": "2026-12-19T05:16:58.000Z",
+      "firstSeen": "2026-12-19T05:38:32.580Z",
+      "lastSeen": "2026-12-22T11:14:16.400Z",
+      "active": true
+    },
+    {
+      "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiaguyanapanamaperusurinamevenezuela",
+      "country": "Colombia",
+      "event": "Weather Alert",
+      "severity": "Severe",
+      "currentSeverity": "Severe",
+      "urgency": "Expected",
+      "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
+      "description": "The  Drought notification level is Orange.",
+      "source": "GDACS",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
+      "publishedAt": "2026-07-03T12:57:35.000Z",
+      "firstSeen": "2026-12-22T11:14:16.400Z",
+      "lastSeen": "2026-12-22T11:14:16.400Z",
       "active": true
     },
     {
@@ -50,23 +82,8 @@
       "publishedAt": "2026-07-03T12:57:35.000Z",
       "firstSeen": "2026-12-17T20:30:23.170Z",
       "lastSeen": "2026-12-22T03:48:09.679Z",
-      "active": true
-    },
-    {
-      "id": "guatemala:earthquake:greenearthquakemagnitude55mdepth:35kminguatemala1912202604:56utc950thousandinmm",
-      "country": "Guatemala",
-      "event": "Earthquake",
-      "severity": "Moderate",
-      "currentSeverity": "Moderate",
-      "urgency": "Future",
-      "headline": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-      "description": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-      "source": "GDACS",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
-      "publishedAt": "2026-12-19T05:16:58.000Z",
-      "firstSeen": "2026-12-19T05:38:32.580Z",
-      "lastSeen": "2026-12-22T03:48:09.679Z",
-      "active": true
+      "active": false,
+      "endedAt": "2026-12-22T11:14:16.400Z"
     },
     {
       "id": "philippines:weatheralert:volcaniceruptionisongoingforkanlaoninphilippines",
