@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T22:15:05.890Z",
+  "lastUpdated": "2026-12-24T02:45:39.482Z",
   "retentionDays": 90,
   "totalEvents": 32,
-  "activeEvents": 4,
+  "activeEvents": 3,
   "events": [
     {
       "id": "philippines:weatheralert:droughtisongoinginbruneiindonesiacambodialaosmalaysiapapuanewguineaphilippi",
@@ -17,7 +17,7 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
       "publishedAt": "2026-04-30T13:07:47.000Z",
       "firstSeen": "2026-11-17T13:08:33.438Z",
-      "lastSeen": "2026-12-23T22:15:05.890Z",
+      "lastSeen": "2026-12-24T02:45:39.482Z",
       "active": true
     },
     {
@@ -33,7 +33,23 @@
       "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
       "publishedAt": "2026-07-03T12:57:40.000Z",
       "firstSeen": "2026-12-17T20:30:23.170Z",
-      "lastSeen": "2026-12-23T22:15:05.890Z",
+      "lastSeen": "2026-12-24T02:45:39.482Z",
+      "active": true
+    },
+    {
+      "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiaecuadorguyanapanamaperusurinametri",
+      "country": "Colombia",
+      "event": "Weather Alert",
+      "severity": "Severe",
+      "currentSeverity": "Severe",
+      "urgency": "Expected",
+      "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad &amp; Tobago, Venezuela",
+      "description": "The  Drought notification level is Orange.",
+      "source": "GDACS",
+      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
+      "publishedAt": "2026-07-03T12:57:35.000Z",
+      "firstSeen": "2026-12-23T17:37:39.990Z",
+      "lastSeen": "2026-12-24T02:45:39.482Z",
       "active": true
     },
     {
@@ -50,23 +66,8 @@
       "publishedAt": "2026-12-19T05:16:58.000Z",
       "firstSeen": "2026-12-19T05:38:32.580Z",
       "lastSeen": "2026-12-23T22:15:05.890Z",
-      "active": true
-    },
-    {
-      "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiaecuadorguyanapanamaperusurinametri",
-      "country": "Colombia",
-      "event": "Weather Alert",
-      "severity": "Severe",
-      "currentSeverity": "Severe",
-      "urgency": "Expected",
-      "headline": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad &amp; Tobago, Venezuela",
-      "description": "The  Drought notification level is Orange.",
-      "source": "GDACS",
-      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
-      "publishedAt": "2026-07-03T12:57:35.000Z",
-      "firstSeen": "2026-12-23T17:37:39.990Z",
-      "lastSeen": "2026-12-23T22:15:05.890Z",
-      "active": true
+      "active": false,
+      "endedAt": "2026-12-24T02:45:39.482Z"
     },
     {
       "id": "colombia:weatheralert:droughtisongoinginarubaboliviabrazilcolombiaguyanapanamaperusurinamevenezuela",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T22:15:05.889Z",
+  "lastUpdated": "2026-12-24T02:45:39.480Z",
   "alerts": {
     "Guatemala": [
       {
@@ -11,18 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-23T22:15:05.843Z"
-      },
-      {
-        "event": "Earthquake",
-        "severity": "Moderate",
-        "urgency": "Future",
-        "headline": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-        "description": "On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-        "source": "GDACS",
-        "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313",
-        "publishedAt": "2026-12-19T05:16:58.000Z",
-        "fetchedAt": "2026-12-23T22:15:05.842Z"
+        "fetchedAt": "2026-12-24T02:45:39.432Z"
       }
     ],
     "Colombia": [
@@ -35,7 +24,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-23T22:15:05.843Z"
+        "fetchedAt": "2026-12-24T02:45:39.432Z"
       }
     ],
     "Philippines": [
@@ -48,7 +37,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-23T22:15:05.843Z"
+        "fetchedAt": "2026-12-24T02:45:39.432Z"
       }
     ]
   },
