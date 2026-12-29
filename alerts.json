@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T19:21:08.373Z",
+  "lastUpdated": "2026-12-29T02:33:53.269Z",
   "alerts": {
     "Guatemala": [
       {
@@ -11,7 +11,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1027449",
         "publishedAt": "2026-07-03T12:57:40.000Z",
-        "fetchedAt": "2026-12-28T19:21:08.160Z"
+        "fetchedAt": "2026-12-29T02:33:53.118Z"
       }
     ],
     "Colombia": [
@@ -24,7 +24,7 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1023877",
         "publishedAt": "2026-07-03T12:57:35.000Z",
-        "fetchedAt": "2026-12-28T19:21:08.160Z"
+        "fetchedAt": "2026-12-29T02:33:53.119Z"
       }
     ],
     "Philippines": [
@@ -37,9 +37,24 @@
         "source": "GDACS",
         "link": "http://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1018545",
         "publishedAt": "2026-04-30T13:07:47.000Z",
-        "fetchedAt": "2026-12-28T19:21:08.160Z"
+        "fetchedAt": "2026-12-29T02:33:53.119Z"
       }
     ]
   },
-  "cityAlerts": {}
+  "cityAlerts": {
+    "Manila": [
+      {
+        "event": "Rain Advisory",
+        "severity": "Moderate",
+        "urgency": "Future",
+        "headline": "Light drizzle in Manila",
+        "description": "Current conditions: Light drizzle. Current rainfall rate: 0.05mm. Today's expected total: 0.9mm. Temperature: 29.4°C, Humidity: 67%, Wind: 3.6 km/h.",
+        "source": "Open-Meteo",
+        "link": "https://open-meteo.com/",
+        "publishedAt": "2026-12-29T02:33:53.269Z",
+        "fetchedAt": "2026-12-29T02:33:53.269Z",
+        "cityLevel": true
+      }
+    ]
+  }
 }
